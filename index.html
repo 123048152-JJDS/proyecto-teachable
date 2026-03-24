@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detector de Animales con Arduino</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.4.0/lib/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ml5@0.12.2/dist/ml5.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Detector de Animales</h1>
+        
+        <div id="videoContainer"></div>
+        
+        <div class="info-panel">
+            <div id="result">Esperando detección...</div>
+            <div id="serialStatus">Preparando conexión serial...</div>
+            <button id="reconnectBtn" class="reconnect-btn">Conectar Arduino</button>
+        </div>
+    </div>
+</body>
+</html>

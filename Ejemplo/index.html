@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control con Teachable Machine</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.dom.min.js"></script>
+  <script src="https://unpkg.com/ml5@0.12.2/dist/ml5.min.js"></script>
+  <script src="sketch.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🤖 Control por Visión</h1>
+    <button id="serialBtn">🔌 Conectar Arduino</button>
+    <div id="videoContainer"></div>
+    <div id="predictions"></div>
+    <div id="serialLog"></div>
+  </div>
+</body>
+</html>

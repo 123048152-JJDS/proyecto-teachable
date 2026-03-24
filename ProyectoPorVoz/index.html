@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control por Voz con ESP32</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.4.0/lib/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/ml5@0.12.2/dist/ml5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.sound.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Control por Voz con ESP32</h1>
+        
+        <div class="info-panel">
+            <div id="result">Esperando detección...</div>
+            <div id="spectrogram"></div>
+            <div id="serialStatus">Preparando conexión serial...</div>
+            <button id="reconnectBtn" class="reconnect-btn">Conectar ESP32</button>
+            <button id="startBtn" class="start-btn">Iniciar Reconocimiento de Voz</button>
+        </div>
+    </div>
+</body>
+</html>
